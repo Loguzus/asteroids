@@ -1,0 +1,11 @@
+* text=auto
+*.py text eol=lf
+*.md text eol=lf
+*.yml text eol=lf
+*.toml text eol=lf
+*.png binary
+*.dll binary
+*.exe binary
+*.pyd binary
+*.ttf binary
+*.bat text eol=crlf
